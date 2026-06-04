@@ -3,7 +3,7 @@
   "displayName": "Gherkin Glow",
   "description": "Adds readable color highlighting for Gherkin .feature files.",
   "version": "0.0.1",
-  "publisher": "nahom",
+  "publisher": "NahomGizaw",
   "license": "MIT",
   "engines": {
     "vscode": "^1.90.0"
