@@ -1,0 +1,53 @@
+{
+  "name": "gherkin-glow",
+  "displayName": "Gherkin Glow",
+  "description": "Adds readable color highlighting for Gherkin .feature files.",
+  "version": "0.0.1",
+  "publisher": "nahom",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:gherkin"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "gherkin",
+        "aliases": [
+          "Gherkin",
+          "feature"
+        ],
+        "extensions": [
+          ".feature"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "gherkinGlow.refresh",
+        "title": "Gherkin Glow: Refresh Highlighting"
+      }
+    ],
+    "configuration": {
+      "title": "Gherkin Glow",
+      "properties": {
+        "gherkinGlow.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable color highlighting for .feature files."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "check": "node --check src/extension.js"
+  },
+  "devDependencies": {}
+}
